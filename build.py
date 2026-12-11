@@ -143,6 +143,7 @@ def page(base, path, title, desc, body, jsonld):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <meta name="google-site-verification" content="2myq7FeGPSV-Vq7zlKj-Eycqn_0k-KJ_dmdIVtWk4zk">
+<meta name="msvalidate.01" content="8A90D7B40048D15D336BF57665651C3A">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="{e(canonical)}">
 <meta property="og:type" content="website">
