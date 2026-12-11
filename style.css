@@ -1,0 +1,31 @@
+:root{--bg:#fbfaf7;--card:#fff;--ink:#222;--muted:#666;--line:#e6e2da;--accent:#3b6ea5;--tag:#fff4c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header.site{border-bottom:1px solid var(--line);background:#fff}
+header.site .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;gap:12px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.brand small{font-weight:500;color:var(--muted);margin-left:6px}
+.blog-link{font-size:.92rem}
+.hero{padding:28px 0 8px}
+.hero h1{font-size:1.7rem;line-height:1.35;margin:0 0 12px}
+.hero p{margin:0 0 10px;color:#333}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px;padding:0;list-style:none}
+.cats a{display:inline-block;padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:#fff;text-decoration:none;font-size:.9rem;color:#333}
+section.cat{margin:34px 0}
+section.cat h2{font-size:1.3rem;margin:0 0 4px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+section.cat h2 a{color:inherit;text-decoration:none}
+section.cat .cdesc{margin:6px 0 12px;color:var(--muted);font-size:.93rem}
+ul.posts{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ul.posts li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+ul.posts h3{font-size:1.03rem;line-height:1.45;margin:0 0 4px}
+ul.posts h3 a{color:var(--ink);text-decoration:none}
+ul.posts h3 a:hover{text-decoration:underline}
+.meta{font-size:.85rem;color:var(--muted);margin:0 0 4px}
+.meta .cat-label{background:var(--tag);color:#5a4a00;border-radius:4px;padding:1px 6px;margin-left:6px}
+.sum{margin:0;color:#333;font-size:.95rem}
+.more{margin:26px 0 10px}
+footer{margin-top:40px;border-top:1px solid var(--line);background:#fff;color:var(--muted);font-size:.88rem}
+footer .wrap{padding-top:16px;padding-bottom:22px}
+@media (max-width:480px){.hero h1{font-size:1.4rem}body{font-size:15px}}
