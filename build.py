@@ -142,6 +142,7 @@ def page(base, path, title, desc, body, jsonld):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
+<meta name="google-site-verification" content="2myq7FeGPSV-Vq7zlKj-Eycqn_0k-KJ_dmdIVtWk4zk">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="{e(canonical)}">
 <meta property="og:type" content="website">
