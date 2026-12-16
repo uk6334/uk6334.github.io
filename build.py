@@ -41,6 +41,7 @@ CATEGORY_ORDER = [
     "로그아웃(휴식Tip)",
     "퇴근 후 스펙업(Study)",
     "사회초년생 정부 혜택",
+    "사회초년생 생활정보",
 ]
 CATEGORY_SLUG = {
     "밥벌이 On(업무 Tip)": "work-tips",
@@ -49,6 +50,7 @@ CATEGORY_SLUG = {
     "로그아웃(휴식Tip)": "rest",
     "퇴근 후 스펙업(Study)": "study",
     "사회초년생 정부 혜택": "gov-benefits",
+    "사회초년생 생활정보": "life-info",
 }
 CATEGORY_DESC = {
     "밥벌이 On(업무 Tip)": "엑셀·PPT·메일·보고·회의 등 퇴근을 앞당기는 실무 팁",
@@ -57,6 +59,7 @@ CATEGORY_DESC = {
     "로그아웃(휴식Tip)": "건강검진, 월요병, 번아웃, 피로 관리 등 퇴근 후 회복",
     "퇴근 후 스펙업(Study)": "자격증 공부, 면접, 경력기술서, 이직 준비",
     "사회초년생 정부 혜택": "연말정산 간소화 등 사회초년생이 챙길 제도와 혜택",
+    "사회초년생 생활정보": "전월세·확정일자 등 사회초년생이 챙겨야 할 생활 정보",
 }
 
 e = lambda s: html.escape(str(s), quote=True)
